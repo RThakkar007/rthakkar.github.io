@@ -190,3 +190,10 @@ This certificate above verifies that Ronakkumar Lalitbhai Thakkar successfully c
 - [Claude Code - The Practical Guide.pdf](https://udemy-certificate.s3.amazonaws.com/pdf/UC-166671bb-443a-45cb-9fc4-56986ec6946b.pdf)
 - [Claude Code - The Practical Guide.jpg](https://udemy-certificate.s3.amazonaws.com/image/UC-166671bb-443a-45cb-9fc4-56986ec6946b.jpg)
 
+
+**18**
+This is to certify that Ronak Lalitbhai Thakkar successfully completed and received a passing grade in Prompt Engineering for Everyone (AI0117EN, provided by IBMSkillsNetwork), A course on cognitiveclass.ai
+Powered by IBM Developer Skills Network.
+- [Prompt Engineering for Everyone](https://courses.cognitiveclass.ai/certificates/2825f244fdf54c3f91097389ea7ba7e4)
+- (To verify Certificate visit)[https://courses.cognitiveclass.ai/certificates/2825f244fdf54c3f91097389ea7ba7e4] 
+
