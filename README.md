@@ -192,8 +192,26 @@ This certificate above verifies that Ronakkumar Lalitbhai Thakkar successfully c
 
 
 **18**
+
 This is to certify that Ronak Lalitbhai Thakkar successfully completed and received a passing grade in Prompt Engineering for Everyone (AI0117EN, provided by IBMSkillsNetwork), A course on cognitiveclass.ai
 Powered by IBM Developer Skills Network.
 - [Prompt Engineering for Everyone](https://courses.cognitiveclass.ai/certificates/2825f244fdf54c3f91097389ea7ba7e4)
 - (To verify Certificate visit)[https://courses.cognitiveclass.ai/certificates/2825f244fdf54c3f91097389ea7ba7e4] 
 
+**19**
+Learn how AI security differs from traditional cybersecurity, explore the three-layer AI architecture model, and examine AI-specific attack techniques including jailbreaking, prompt injection, model manipulation, data exfiltration, and overreliance.
+Learning objectives
+
+After completing this module, you'll be able to:
+
+    Describe how AI security differs from traditional cybersecurity
+    Identify the three layers of AI architecture and the security concerns at each layer
+    Explain AI-specific attack techniques, including jailbreaking, prompt injection, model manipulation, data exfiltration, and overreliance
+    Describe mitigation strategies for each attack type
+
+**20**
+
+Fundamentals of AI security
+
+https://learn.microsoft.com/en-us/training/modules/fundamentals-ai-security/
+- [Fundamentals of AI security](https://learn.microsoft.com/en-us/users/ronakkumarlalitbhaithakkar-0666/achievements/y4yf66tr)
