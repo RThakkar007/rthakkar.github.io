@@ -215,3 +215,8 @@ Fundamentals of AI security
 
 https://learn.microsoft.com/en-us/training/modules/fundamentals-ai-security/
 - [Fundamentals of AI security](https://learn.microsoft.com/en-us/users/ronakkumarlalitbhaithakkar-0666/achievements/y4yf66tr)
+
+- [Responsible AI with GitHub Copilot](https://learn.microsoft.com/en-us/users/ronakkumarlalitbhaithakkar-0666/achievements/print/nex6k2uf)
+
+
+**21**
