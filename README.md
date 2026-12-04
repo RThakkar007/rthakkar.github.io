@@ -218,3 +218,13 @@ https://learn.microsoft.com/en-us/training/modules/fundamentals-ai-security/
 - [Responsible AI with GitHub Copilot](https://learn.microsoft.com/en-us/users/ronakkumarlalitbhaithakkar-0666/achievements/print/nex6k2uf)
 - [AI security controls](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/X4RX2GRY?sharingId=5A5E741FB470F4E4)
 - [NAME](URL)
+
+**21**
+
+- [Python 101 for Data Science](https://courses.cognitiveclass.ai/certificates/e5280a53ef324e168d35d63a8d182f23) [Linkedin Uploaded] - Date 12-4-2026
+Short & Punchy (Great for quick scrolling)
+Milestone unlocked: I just completed Python 101 for Data Science via IBM Developer Skills Network.
+Focused on building strong fundamentals in Python for data analysis and problem-solving. Always glad to sharpen the basics before tackling bigger datasets and real-world challenges.
+On to the next step in my data journey.
+#Python #DataScience #CareerGrowth #TechSkills #IBM
+
