@@ -162,6 +162,7 @@ This certificate above verifies that Ronakkumar Lalitbhai Thakkar successfully c
 
 
 -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
 ALL GOOGLE CERTIFICATE
 
 https://www.cloudskillsboost.google/public_profiles/81eb8c3d-0be6-4c5f-aafa-2aa8ef9dddca
@@ -183,6 +184,8 @@ This certificate above verifies that Ronakkumar Lalitbhai Thakkar successfully c
 - [Learn Generative AI for Software Testing.jpg](https://udemy-certificate.s3.amazonaws.com/image/UC-30fb0874-fdb7-45ab-9409-f688663b9de4.jpg)
 - [Learn Generative AI for Software Testing.pdf](https://udemy-certificate.s3.amazonaws.com/pdf/UC-30fb0874-fdb7-45ab-9409-f688663b9de4.pdf)
 
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
 **17**
 
 This certificate above verifies that Ronakkumar Lalitbhai Thakkar successfully completed the course [Claude Code - The Practical Guide](https://udemy.com/certificate/UC-166671bb-443a-45cb-9fc4-56986ec6946b/) on 07/03/2026 as taught by undefined on Udemy. The certificate indicates the entire course was completed as validated by the student. The course length represents the total hours of the videos and article lectures of the course at the time of most recent completion.
@@ -190,13 +193,16 @@ This certificate above verifies that Ronakkumar Lalitbhai Thakkar successfully c
 - [Claude Code - The Practical Guide.pdf](https://udemy-certificate.s3.amazonaws.com/pdf/UC-166671bb-443a-45cb-9fc4-56986ec6946b.pdf)
 - [Claude Code - The Practical Guide.jpg](https://udemy-certificate.s3.amazonaws.com/image/UC-166671bb-443a-45cb-9fc4-56986ec6946b.jpg)
 
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 
 **18**
 
 This is to certify that Ronak Lalitbhai Thakkar successfully completed and received a passing grade in Prompt Engineering for Everyone (AI0117EN, provided by IBMSkillsNetwork), A course on cognitiveclass.ai
 Powered by IBM Developer Skills Network.
 - [Prompt Engineering for Everyone](https://courses.cognitiveclass.ai/certificates/2825f244fdf54c3f91097389ea7ba7e4)
-- (To verify Certificate visit)[https://courses.cognitiveclass.ai/certificates/2825f244fdf54c3f91097389ea7ba7e4] 
+- (To verify Certificate visit)[https://courses.cognitiveclass.ai/certificates/2825f244fdf54c3f91097389ea7ba7e4]
+  
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 
 **19**
 Learn how AI security differs from traditional cybersecurity, explore the three-layer AI architecture model, and examine AI-specific attack techniques including jailbreaking, prompt injection, model manipulation, data exfiltration, and overreliance.
@@ -209,6 +215,8 @@ After completing this module, you'll be able to:
     Explain AI-specific attack techniques, including jailbreaking, prompt injection, model manipulation, data exfiltration, and overreliance
     Describe mitigation strategies for each attack type
 
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
 **20**
 
 Fundamentals of AI security
@@ -219,6 +227,8 @@ https://learn.microsoft.com/en-us/training/modules/fundamentals-ai-security/
 - [AI security controls](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/X4RX2GRY?sharingId=5A5E741FB470F4E4)
 - [NAME](URL)
 
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
 **21**
 
 - [Python 101 for Data Science](https://courses.cognitiveclass.ai/certificates/e5280a53ef324e168d35d63a8d182f23) [Linkedin Uploaded] - Date 12-4-2026
@@ -228,3 +238,4 @@ Focused on building strong fundamentals in Python for data analysis and problem-
 On to the next step in my data journey.
 #Python #DataScience #CareerGrowth #TechSkills #IBM
 
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
