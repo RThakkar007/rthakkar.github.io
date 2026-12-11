@@ -243,3 +243,10 @@ On to the next step in my data journey.
 
 **22**
 
+
+[Building applications with GitHub Copilot agent mode](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/WQR2KMQN?sharingId=5A5E741FB470F4E4)
+
+
+**23**
+
+
