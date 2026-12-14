@@ -1,4 +1,4 @@
-Portfolio
+<img width="220" height="124" alt="image" src="https://github.com/user-attachments/assets/d3cc6da0-4edd-4a13-bb69-907e328a0fb6" />Portfolio
 - [Ronak Folio1](https://rthakkar007.github.io/ronak-portfolio-cyber-teal/) [Link](https://ronakthakkar.netlify.app/)
 - [Ronak Folio2 Gold ](https://rthakkar007.github.io/ronak-portfolio-obsidian-gold) [SiteLink](https://ronakthakkar.netlify.app/)
 
@@ -242,7 +242,6 @@ On to the next step in my data journey.
 -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 
 **22**
-
 
 [Building applications with GitHub Copilot agent mode](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/WQR2KMQN?sharingId=5A5E741FB470F4E4)
 
