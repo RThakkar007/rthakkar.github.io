@@ -226,6 +226,7 @@ https://learn.microsoft.com/en-us/training/modules/fundamentals-ai-security/
 - [Responsible AI with GitHub Copilot](https://learn.microsoft.com/en-us/users/ronakkumarlalitbhaithakkar-0666/achievements/print/nex6k2uf)
 - [AI security controls](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/X4RX2GRY?sharingId=5A5E741FB470F4E4)
 - [Introduction to GitHub Copilot](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/32N5BNUH?sharingId=5A5E741FB470F4E4)
+- [Introduction to prompt engineering with GitHub Copilot](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/J8GUENAT?sharingId=5A5E741FB470F4E4)
 - [NAME](URL)
 
 -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
@@ -247,6 +248,3 @@ On to the next step in my data journey.
 
 
 **23**
-
-
-
