@@ -227,6 +227,9 @@ https://learn.microsoft.com/en-us/training/modules/fundamentals-ai-security/
 - [AI security controls](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/X4RX2GRY?sharingId=5A5E741FB470F4E4)
 - [Introduction to GitHub Copilot](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/32N5BNUH?sharingId=5A5E741FB470F4E4)
 - [Introduction to prompt engineering with GitHub Copilot](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/J8GUENAT?sharingId=5A5E741FB470F4E4)
+- [Accelerate development with Copilot in the cloud](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/FP7WGKMX?sharingId=5A5E741FB470F4E4)
+- [Introduction to MCP Server](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/NEA86HMF?sharingId=5A5E741FB470F4E4)
+- 
 - [NAME](URL)
 
 -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
