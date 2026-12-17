@@ -229,6 +229,8 @@ https://learn.microsoft.com/en-us/training/modules/fundamentals-ai-security/
 - [Introduction to prompt engineering with GitHub Copilot](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/J8GUENAT?sharingId=5A5E741FB470F4E4)
 - [Accelerate development with Copilot in the cloud](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/FP7WGKMX?sharingId=5A5E741FB470F4E4)
 - [Introduction to MCP Server](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/NEA86HMF?sharingId=5A5E741FB470F4E4)
+- [Using advanced GitHub Copilot features](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/YKV26GSR?sharingId=5A5E741FB470F4E4)
+- [Using GitHub Copilot with Python](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/ZTPENM92?sharingId=5A5E741FB470F4E4)
 - 
 - [NAME](URL)
 
