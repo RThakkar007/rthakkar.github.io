@@ -236,6 +236,7 @@ https://learn.microsoft.com/en-us/training/modules/fundamentals-ai-security/
 - [Management and customization considerations with GitHub Copilot](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/2SKQ775V?sharingId=5A5E741FB470F4E4)
 - [GitHub Copilot Fundamentals Part 1 of 2](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/CANHFKH9?sharingId=5A5E741FB470F4E4)
 - [Develop unit tests using GitHub Copilot tools](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/32YNRJFH?sharingId=5A5E741FB470F4E4)
+- [Building applications with GitHub Copilot agent mode](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/WQR2KMQN?sharingId=5A5E741FB470F4E4)
 - 
 - [NAME](URL)
 
@@ -251,18 +252,18 @@ On to the next step in my data journey.
 #Python #DataScience #CareerGrowth #TechSkills #IBM
 
 -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-
 **22**
 
-[Building applications with GitHub Copilot agent mode](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/WQR2KMQN?sharingId=5A5E741FB470F4E4)
 
-
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 **23**
 
-This certificate above verifies that Ronakkumar Lalitbhai Thakkar successfully completed the course [MCP Masterclass: Complete Guide to MCP in Python [2025]]((https://udemy-certificate.s3.amazonaws.com/image/UC-1160bdaa-9649-4beb-a04a-09b96ea5e8f4.jpg)) on 12/16/2026 as taught by Henry Habib, The Intelligent Worker on Udemy. The certificate indicates the entire course was completed as validated by the student. The course length represents the total hours of the videos and article lectures of the course at the time of most recent completion.
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 
 **24**
 This certificate above verifies that Ronakkumar Lalitbhai Thakkar successfully completed the course [MCP Masterclass: Complete Guide to MCP in Python [2025]](https://tm.udemy.com/certificate/UC-1160bdaa-9649-4beb-a04a-09b96ea5e8f4/) on 12/16/2026 as taught by Henry Habib, The Intelligent Worker on Udemy. The certificate indicates the entire course was completed as validated by the student. The course length represents the total hours of the videos and article lectures of the course at the time of most recent completion.
 
 - [MCP Masterclass: Complete Guide to MCP in Python [2025.JPG](https://udemy-certificate.s3.amazonaws.com/image/UC-1160bdaa-9649-4beb-a04a-09b96ea5e8f4.jpg)
+
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 
