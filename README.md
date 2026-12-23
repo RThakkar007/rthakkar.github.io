@@ -234,7 +234,9 @@ https://learn.microsoft.com/en-us/training/modules/fundamentals-ai-security/
 - [Responsible AI with GitHub Copilot](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/NEX6K2UF?sharingId=5A5E741FB470F4E4)
 - [GitHub Copilot Across Environments: IDE, Chat, GitHub.com, Command Line Techniques, and the GitHub Copilot App](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/CAN3QXA9?sharingId=5A5E741FB470F4E4)
 - [Management and customization considerations with GitHub Copilot](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/2SKQ775V?sharingId=5A5E741FB470F4E4)
-- []
+- [GitHub Copilot Fundamentals Part 1 of 2](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/CANHFKH9?sharingId=5A5E741FB470F4E4)
+- [Develop unit tests using GitHub Copilot tools](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/32YNRJFH?sharingId=5A5E741FB470F4E4)
+- 
 - [NAME](URL)
 
 -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
