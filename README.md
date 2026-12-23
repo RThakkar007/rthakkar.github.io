@@ -259,9 +259,10 @@ On to the next step in my data journey.
 
 **23**
 
-This certificate above verifies that Ronakkumar Lalitbhai Thakkar successfully completed the course [MCP Masterclass: Complete Guide to MCP in Python [2025]]((https://udemy-certificate.s3.amazonaws.com/image/UC-1160bdaa-9649-4beb-a04a-09b96ea5e8f4.jpg)
-) on 12/16/2026 as taught by Henry Habib, The Intelligent Worker on Udemy. The certificate indicates the entire course was completed as validated by the student. The course length represents the total hours of the videos and article lectures of the course at the time of most recent completion.
+This certificate above verifies that Ronakkumar Lalitbhai Thakkar successfully completed the course [MCP Masterclass: Complete Guide to MCP in Python [2025]]((https://udemy-certificate.s3.amazonaws.com/image/UC-1160bdaa-9649-4beb-a04a-09b96ea5e8f4.jpg)) on 12/16/2026 as taught by Henry Habib, The Intelligent Worker on Udemy. The certificate indicates the entire course was completed as validated by the student. The course length represents the total hours of the videos and article lectures of the course at the time of most recent completion.
 
 **24**
-- 
+This certificate above verifies that Ronakkumar Lalitbhai Thakkar successfully completed the course [MCP Masterclass: Complete Guide to MCP in Python [2025]](https://tm.udemy.com/certificate/UC-1160bdaa-9649-4beb-a04a-09b96ea5e8f4/) on 12/16/2026 as taught by Henry Habib, The Intelligent Worker on Udemy. The certificate indicates the entire course was completed as validated by the student. The course length represents the total hours of the videos and article lectures of the course at the time of most recent completion.
+
+- [MCP Masterclass: Complete Guide to MCP in Python [2025.JPG](https://udemy-certificate.s3.amazonaws.com/image/UC-1160bdaa-9649-4beb-a04a-09b96ea5e8f4.jpg)
 
