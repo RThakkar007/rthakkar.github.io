@@ -231,6 +231,7 @@ https://learn.microsoft.com/en-us/training/modules/fundamentals-ai-security/
 - [Introduction to MCP Server](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/NEA86HMF?sharingId=5A5E741FB470F4E4)
 - [Using advanced GitHub Copilot features](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/YKV26GSR?sharingId=5A5E741FB470F4E4)
 - [Using GitHub Copilot with Python](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/ZTPENM92?sharingId=5A5E741FB470F4E4)
+- [Responsible AI with GitHub Copilot](https://learn.microsoft.com/api/achievements/share/en-us/RonakkumarLalitbhaiThakkar-0666/NEX6K2UF?sharingId=5A5E741FB470F4E4)
 - 
 - [NAME](URL)
 
@@ -256,3 +257,7 @@ On to the next step in my data journey.
 
 This certificate above verifies that Ronakkumar Lalitbhai Thakkar successfully completed the course [MCP Masterclass: Complete Guide to MCP in Python [2025]]((https://udemy-certificate.s3.amazonaws.com/image/UC-1160bdaa-9649-4beb-a04a-09b96ea5e8f4.jpg)
 ) on 12/16/2026 as taught by Henry Habib, The Intelligent Worker on Udemy. The certificate indicates the entire course was completed as validated by the student. The course length represents the total hours of the videos and article lectures of the course at the time of most recent completion.
+
+**24**
+- 
+
