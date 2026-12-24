@@ -86,14 +86,12 @@ This certificate above verifies that Ronak Thakkar successfully completed the co
 
 -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 
-
 **8.**
 This certificate above verifies that Ronakkumar Lalitbhai Thakkar successfully completed the course [Understanding ISTQB Foundation Level (CTFL)](https://udemy.com/certificate/UC-0c9cf432-b956-4156-83fe-ddc3486e33a3/) V4.0 - 2024 on 10/05/2024 as taught by Maged Koshty on Udemy. The certificate indicates the entire course was completed as validated by the student. The course duration represents the total video hours of the course at time of most recent completion.
 
 - [Understanding ISTQB Foundation Level (CTFL)](https://udemy-certificate.s3.amazonaws.com/image/UC-0c9cf432-b956-4156-83fe-ddc3486e33a3.jpg)
 
 -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-
 
 **9.**
 This certificate above verifies that Ronak Thakkar successfully completed the course [Think Like a Leader](https://udemy.com/certificate/UC-a04c4e7f-73ad-49e2-9c52-5b170fc377ac/) with Brian Tracy on 11/15/2024 as taught by Brian Tracy on Udemy. The certificate indicates the entire course was completed as validated by the student. The course duration represents the total video hours of the course at time of most recent completion.
@@ -103,7 +101,6 @@ This certificate above verifies that Ronak Thakkar successfully completed the co
 
 
 -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-
 
 **10.**
 This certificate above verifies that Ronak Thakkar successfully completed the course [Learn Manual Software Testing + Agile with Jira Tool](https://udemy.com/certificate/UC-79db68e7-af11-4ced-8f72-5f6c442d907d/) on 01/28/2025 as taught by Pavan Kumar on Udemy. The certificate indicates the entire course was completed as validated by the student. The course duration represents the total video hours of the course at time of most recent completion.
@@ -252,13 +249,16 @@ On to the next step in my data journey.
 #Python #DataScience #CareerGrowth #TechSkills #IBM
 
 -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
 **22**
+This certificate above verifies that Ronakkumar Lalitbhai Thakkar successfully completed the course [LangChain and LangGraph Crash Course](https://tm.udemy.com/certificate/UC-546b4dee-ca47-4c93-a9fc-e98823ce947c/) on 12/24/2026 as taught by Greg Lim on Udemy. The certificate indicates the entire course was completed as validated by the student. The course length represents the total hours of the videos and article lectures of the course at the time of most recent completion.
+
+- [LangChain and LangGraph Crash Course.jpg](https://udemy-certificate.s3.amazonaws.com/image/UC-546b4dee-ca47-4c93-a9fc-e98823ce947c.jpg)
+- [LangChain and LangGraph Crash Course.pdf](https://udemy-certificate.s3.amazonaws.com/pdf/UC-546b4dee-ca47-4c93-a9fc-e98823ce947c.pdf)
 
 
 -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-**23**
 
--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 
 **24**
 This certificate above verifies that Ronakkumar Lalitbhai Thakkar successfully completed the course [MCP Masterclass: Complete Guide to MCP in Python [2025]](https://tm.udemy.com/certificate/UC-1160bdaa-9649-4beb-a04a-09b96ea5e8f4/) on 12/16/2026 as taught by Henry Habib, The Intelligent Worker on Udemy. The certificate indicates the entire course was completed as validated by the student. The course length represents the total hours of the videos and article lectures of the course at the time of most recent completion.
@@ -266,4 +266,10 @@ This certificate above verifies that Ronakkumar Lalitbhai Thakkar successfully c
 - [MCP Masterclass: Complete Guide to MCP in Python [2025.JPG](https://udemy-certificate.s3.amazonaws.com/image/UC-1160bdaa-9649-4beb-a04a-09b96ea5e8f4.jpg)
 
 -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+**25**
+
+
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+**26**
 
